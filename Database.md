@@ -1,3 +1,1 @@
-# Database
-
 Transactions are used in business operations that consist of multiple database queries that must all be succesful, e.g. create new publication ISBN identifier. Transactions are always implemented on model level and functions on table level classes must be called from the same model only. All the other parts of the system (e.g. controller, view, other models) must use the functions through model classes. Database queries are placed on table level, not on model, view or controller level. However, there are some exceptions because of Joomla's conventions, e.g. ```getListQuery``` function in ```mymodels``` class that returns a list of database items for the list view.

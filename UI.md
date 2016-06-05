@@ -1,5 +1,3 @@
-# UI
-
 Under the ```/views/classname/``` directory there are number of files. There is almost always a file called view.html.php. It is called the view file, but there can be more than one depending on the type of output to produce. It has a specific naming convention, view.output_type.php, where the output type can be html, feed, pdf, raw or error. What this means is when HTML output for this particular view is wanted, the view.html.php file is used. When the RSS output is wanted, the view.feed.php file is used. This feature is used when publication Marc21 [preview](https://github.com/petkivim/id-registry/blob/master/src/monograph-publishers/com_isbnregistry/admin/views/publication/view.preview.php) is showed and when Marc21 file is [downloaded](https://github.com/petkivim/id-registry/blob/master/src/monograph-publishers/com_isbnregistry/admin/views/publication/view.raw.php). Therefore, the publication has three view files: ```view.html.php```, ```view.preview.php``` and ```view.raw.php```. When accessing the page the format can be specified using ```format``` URL parameter, e.g. ```format=preview```, ```format=raw```.
 
 ```

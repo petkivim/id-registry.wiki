@@ -19,3 +19,5 @@ There are three different events related to ISBN publishers and three events rel
   * new identifiers generated (publisher identifier length 3-6 characters)
   * new identifier generated for a publication 
   * new publisher record created (publisher identifier length 7 characters)
+
+On ISBN & ISMN Registry configuration a message type must be selected for each event. In addition, there's also a configuration for attachment header.

@@ -32,4 +32,6 @@ There are also five other configuration items related to messaging:
 
 #### Group messages
 
-It's possible to send group messages to multiple recipients at once. When a group message is sent message type, recipients and active / passive publishers must be chosen. Recipients are chosen by the size of the active publisher identifier. Group messages are sent in a different thread using ```exec``` as sending the messages may require some time if there are many recipients.
+It's possible to send group messages to multiple recipients at once. When a group message is sent message type and recipients must be chosen. Only message types that have templates in all the content languages are available. Recipients are chosen by the size of the active publisher identifier. 
+
+Group messages are sent in a different thread using ```exec``` as sending the messages may require some time if there are many recipients. In this way the main thread and the UI don't get blocked while the messages are being sent.

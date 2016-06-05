@@ -3,5 +3,5 @@
   * [Database](Database)
 * [Messaging](Messaging)
   * [ISBN & ISMN Registry Messaging](ISBN & ISMN Registry Messaging)
-  * [ISSN Registry](ISSN Registry)
+  * [ISSN Registry Messaging](ISSN Registry Messaging)
 * [Configuration](Configuration)

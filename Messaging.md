@@ -8,7 +8,9 @@ The system supports sending different types of messages on different events. On 
 
 Emails are sent in HTML format. Message templates can contain text, HTML tags and variables that are replaced with system data when the message template is loaded. The variables are placed between ```#``` characters, e.g. ```#DATE#``` and they are processed in ```com_xxxx/admin/models/message.php``` class.
 
-Message type - event mapping is done in the backend Configuration section. In addition, also sender's email address and message sending on / off can be configured. When message sending is turned off, the messages are generated and stored in the system, but they are not sent to the recipient. 
+Message type - event mapping is done in the backend Configuration section. In addition, also sender's email address and message sending on / off can be configured. When message sending is turned off, the messages are generated and stored in the system, but they are not sent to the recipient.
+
+Message type can't be selected on configuration unless there are message templates representing the type in all the available languages. If a message type can not be found on the configuration, the most probable reason is that there's no message template of the type in one or more language.
 
 #### Languages
 

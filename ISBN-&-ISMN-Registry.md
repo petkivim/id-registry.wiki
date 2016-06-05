@@ -8,3 +8,14 @@ ISBN & ISMN Registry supports the following variables:
 * DATE - current date dd.mm.yyyy
 * USER - name of the user who generates the message
 * ADDRESS - publisher address
+
+There are three different events related to ISBN publishers and three events related to ISMN publishers.
+
+* ISBN publishers
+  * new identifiers generated (publisher identifier length 1-4 characters)
+  * new identifier generated for a publication 
+  * new publisher record created (publisher identifier length 5 characters)
+* ISMN publishers
+  * new identifiers generated (publisher identifier length 3-6 characters)
+  * new identifier generated for a publication 
+  * new publisher record created (publisher identifier length 7 characters)

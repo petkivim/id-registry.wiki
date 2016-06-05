@@ -24,8 +24,8 @@ On ISBN & ISMN Registry configuration a message type must be selected for each e
 
 There are also five other configuration items related to messaging:
 
-* Sender's email address is used in from field.
-* CC address is used in bcc field.
+* Sender's email address is used in ```from``` field.
+* CC address is used in ```bcc``` field.
 * Maximum number of identifiers in the message body limit. If the number of generated identifiers exceed this limit, the identifiers are placed in an attachment.
 * Send email on / off.
 * Send message interval in micro seconds. The default value is 500000 => 0,5 s. This value is used when sending group messages to multiple recipients.

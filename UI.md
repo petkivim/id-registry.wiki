@@ -4,6 +4,8 @@ Under the ```/views/classname/``` directory there are number of files. There is 
 https://{SITE}/administrator/index.php?option=com_isbnregistry&view=publication&layout=edit&id=84&format=preview
 ```
 
+### Fields
+
 The fields of the backend forms are defined in XML files located in ```com_xxxx/admin/models/forms``` folder, e.g. ISBN/ISMN registry [forms](https://github.com/petkivim/id-registry/tree/master/src/monograph-publishers/com_isbnregistry/admin/models/forms). Most of the fields are standard Joomla field types, but in addition there are some custom fields that are located in ```com_xxxx/admin/models/fields``` folder. Field validation is implemented using Joomla's front end validation framework. Validation rules are defined using jQuery and ```js``` files containing the rules are located in the ```com_xxxx/admin/scripts``` folder. For example:
 
 Definition of publisher's ```official_name``` field in ```com_xxxx/admin/models/forms/publisher.xml``` file.

@@ -10,4 +10,4 @@ Emails are sent in HTML format. Message templates can contain text, HTML tags an
 
 Message type - event mapping is done in the backend Configuration section. In addition, also sender's email address and message sending on / off can be configured. When message sending is turned off, the messages are generated and stored in the system, but they are not sent to the recipient. 
 
-Available languages are controlled through Joomla's content languages configuration. 
+Available languages are controlled through Joomla's content languages configuration. Adding support for a new language is done installing a new content language.

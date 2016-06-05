@@ -29,3 +29,7 @@ There are also five other configuration items related to messaging:
 * Maximum number of identifiers in the message body limit. If the number of generated identifiers exceed this limit, the identifiers are placed in an attachment.
 * Send email on / off.
 * Send message interval in micro seconds. The default value is 500000 => 0,5 s. This value is used when sending group messages to multiple recipients.
+
+#### Group messages
+
+It's possible to send group messages to multiple recipients at once. When a group message is sent message type, recipients and active / passive publishers must be chosen. Recipients are chosen by the size of the active publisher identifier. Group messages are sent in a different thread using ```exec``` as sending the messages may require some time if there are many recipients.

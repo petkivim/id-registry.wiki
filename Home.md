@@ -2,6 +2,6 @@
   * [UI](UI)
   * [Database](Database)
 * [Messaging](Messaging)
-  * [ISBN & ISMN Registry](ISBN & ISMN Registry)
+  * [ISBN & ISMN Registry Messaging](ISBN & ISMN Registry Messaging)
   * [ISSN Registry](ISSN Registry)
 * [Configuration](Configuration)

@@ -11,10 +11,9 @@ ISSN Registry supports the following variables:
 There's one event related to ISSN applications and one event related to ISSN publishers.
 
 * ISSN applications
-  * application processed (all the publications included in the application have received ISSN number)
+  * application processed - information about generated ISSN numbers is sent to publisher 
 * ISSN publishers
-  * notify publisher
-
+  * notify publisher - a list containing all the publisher's publications is sent to publisher
 
 On ISSN Registry configuration a message type must be selected for each event.
 

@@ -1,5 +1,7 @@
 The system is based on Joomla! CMS 3.X Platform and the architecture follows the rules and guidelines for Joomla [components](https://docs.joomla.org/Absolute_Basics_of_How_a_Component_Functions) and [plugins](https://docs.joomla.org/J3.x:Creating_a_Plugin_for_Joomla). 
 
+Front-end ISBN / ISMN / ISSN application forms are implemented as content plugins and backend sections as components. However, the public ISBN / ISMN publisher search feature is implemented as a part of the ISBN / ISMN backend component.
+
 ## Ajax Calls
 
 In general the system is based on Joomla MVC architecture, but there are some backend features that use asynchronous Ajax calls instead.
